@@ -1,0 +1,5 @@
+# Hugging Face dataset BytedTsinghua-SIA/DAPO-Math-17k, revision 65877096c24ffa7abc4e4fa5edb95cf3413a5674, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k/resolve/65877096c24ffa7abc4e4fa5edb95cf3413a5674/.gitattributes
+README.md	145	f250314c953b32cd1d25327c88d44c69dc4d8cae43f5991d46d235497cca9f35	size+hf-git-blob-sha1-verified	DAPO-Math-17k	https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k/resolve/65877096c24ffa7abc4e4fa5edb95cf3413a5674/README.md
+data/dapo-math-17k.parquet	299363855	534375d6bb8630d22ab46a56e11f2ffec1d288d8f7d04099bc82d68948705941	size+hf-lfs-sha256-verified	DAPO-Math-17k	https://huggingface.co/datasets/BytedTsinghua-SIA/DAPO-Math-17k/resolve/65877096c24ffa7abc4e4fa5edb95cf3413a5674/data/dapo-math-17k.parquet
